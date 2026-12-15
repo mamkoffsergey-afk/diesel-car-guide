@@ -1,4 +1,4 @@
-"""Build the standalone atlas and append it to the intact source if available."""
+"""Build the standalone companion atlas and verify image checksums."""
 import hashlib
 import json
 from pathlib import Path
@@ -74,17 +74,3 @@ for n, chapter in enumerate(chapters):
 doc.set_toc([[1, t, i+1] for i, t in enumerate(chapters)])
 doc.subset_fonts()
 doc.save(out/"Atlas.pdf", garbage=4, deflate=True)
-source = Path("Diesel_Car_Book.pdf")
-if source.exists():
-    book = pdf.open(source)
-    if len(book) != 46:
-        raise ValueError("Ожидается исходная книга из 46 страниц")
-    book.insert_pdf(doc)
-    target = out/"Diesel_Car_Illustrated.pdf"
-    book.save(target)
-    with pdf.open(source) as original, pdf.open(target) as result:
-        assert len(result) == 56
-        for p in original:
-            q = result[p.number]
-            assert p.get_text() == q.get_text()
-            assert p.get_pixmap().digest == q.get_pixmap().digest

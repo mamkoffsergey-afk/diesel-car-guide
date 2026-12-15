@@ -19,9 +19,7 @@ jobs:
           sudo apt-get install -y fonts-dejavu-core
           python -m pip install PyMuPDF==1.26.6 fonttools==4.60.1
           python scripts/atlas.py
-          if [ ! -f Diesel_Car_Book.pdf ]; then
-            echo "::warning::Diesel_Car_Book.pdf missing. Only Atlas.pdf was built."
-          fi
+          python scripts/book.py
       - uses: actions/upload-artifact@v4
         with:
           name: illustrated-pdf
