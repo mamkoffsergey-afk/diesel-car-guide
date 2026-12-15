@@ -1,0 +1,21 @@
+name: Photo download test
+on:
+  push:
+    branches: [illustrated-edition]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download freely licensed sample image
+        run: |
+          mkdir -p photos
+          curl --fail --location --retry 2 -A 'DieselCarGuide/1.0 (https://github.com/mamkoffsergey-afk/diesel-car-guide)' 'https://commons.wikimedia.org/wiki/Special:FilePath/Example.jpg' -o photos/example.jpg
+          file photos/example.jpg
+          python -c "from PIL import Image; Image.open('photos/example.jpg').verify()"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photo-test
+          path: photos/
