@@ -1,13 +1,13 @@
 name: Illustrated PDF
 on:
   push:
-    branches: [illustrated-edition]
+    branches: [main, illustrated-edition]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   build:
-    if: github.ref == 'refs/heads/illustrated-edition'
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/illustrated-edition'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

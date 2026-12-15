@@ -1,7 +1,7 @@
 name: Photo download test
 on:
   push:
-    branches: [illustrated-edition]
+    branches: [main, illustrated-edition]
   workflow_dispatch:
 permissions:
   contents: read

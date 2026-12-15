@@ -1,7 +1,7 @@
 name: Collect photo candidates
 on:
   push:
-    branches: [illustrated-edition]
+    branches: [main, illustrated-edition]
     paths:
       - scripts/collect_photos.py
       - .github/workflows/collect-photos.yml
