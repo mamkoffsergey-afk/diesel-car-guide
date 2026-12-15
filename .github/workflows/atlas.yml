@@ -1,0 +1,29 @@
+name: Illustrated PDF
+on:
+  push:
+    branches: [illustrated-edition]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/illustrated-edition'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          python -m pip install PyMuPDF==1.26.6 fonttools==4.60.1
+          python scripts/atlas.py
+          if [ ! -f Diesel_Car_Book.pdf ]; then
+            echo "::warning::Diesel_Car_Book.pdf missing. Only Atlas.pdf was built."
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: illustrated-pdf
+          path: build/*.pdf
+          if-no-files-found: error
