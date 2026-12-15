@@ -1,4 +1,5 @@
 """Typeset the Russian buyer's guide, including photo credits and navigation."""
+from catalogs import verify_catalogs
 from plates import append_plates
 import json
 from pathlib import Path
@@ -125,6 +126,9 @@ for label,url,desc in [
     y = write(45,y+3,desc,12)
 write(45,y+32,"Под фотографиями есть ссылки на Wikimedia Commons, под патентными листами — на оригиналы. Для CC BY-SA и CC0 нажмите на строку авторства, чтобы открыть условия. Изображения масштабированы без обрезки. Обложка повторяет фотографию из главы об Octavia II.",12)
 append_plates(doc, toc, back=True)
+links.append((1, pdf.Rect(42,749,550,770), len(doc)-1))
+page = doc[1]
+write(45,763,f"{len(doc)-1:02}       Указатель схем и номеров деталей",11,True,sea)
 for i,rect,target in links:
     action = dict(kind=pdf.LINK_GOTO,page=target-1,to=pdf.Point(0,0)) if isinstance(target,int) else dict(kind=pdf.LINK_URI,uri=target)
     doc[i].insert_link({"from":rect,**action})
@@ -134,7 +138,7 @@ Path("build").mkdir(exist_ok=True)
 path = "build/Diesel_Car_Illustrated.pdf"
 doc.save(path,garbage=4,deflate=True)
 with pdf.open(path) as check:
-    assert len(check[1].get_links()) == len(titles)+1
+    assert len(check[1].get_links()) == len(titles)+2
     for p in check:
         assert '�' not in p.get_text()
         assert all(p.rect.contains(pdf.Rect(b[:4])) for b in p.get_text("blocks"))
@@ -146,3 +150,4 @@ with pdf.open(path) as check:
         if n:
             assert assets[n-1]['source'] in [l.get('uri') for l in p.get_links()]
     print(len(check), "pages verified")
+verify_catalogs(path)

@@ -1,6 +1,6 @@
 # Отчёт о выпуске «Дизель с пробегом»
 
-Новая авторская редакция объёмом 41 страницу. Исходная книга Diesel_Car_Book.pdf недоступна, поэтому восстановление или совпадение с её текстом не заявляется.
+Новая авторская редакция объёмом 43 страницы. Исходная книга Diesel_Car_Book.pdf недоступна, поэтому восстановление или совпадение с её текстом не заявляется.
 
 - Страницы 3–5 посвящены бюджету, документам и сравнению автомобилей.
 - На страницах 6–19 рассмотрены 12 позиций из перечня проекта. Для Corolla Verso выделены два поколения, для Verso — варианты до и после обновления.
@@ -48,3 +48,7 @@
 - Стр. 39 — [Bosch Unit Injector.JPG](https://commons.wikimedia.org/wiki/File:Bosch_Unit_Injector.JPG), Panoha, CC BY-SA 3.0. [Схема Škoda](https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/2.0/125_kw_tdi_pd_engine/fuel_preparation_system_diesel_injection/repairing_the_diesel_direct_injection_system_control_unit/unit_injectors_summary_of_components/)
 - Стр. 40 — [US 4497299 A · лист 1](https://patents.google.com/patent/US4497299A/en), Michael M. Schechter, Патент США
 - Стр. 41 — [Diesel particulate filter 01.JPG](https://commons.wikimedia.org/wiki/File:Diesel_particulate_filter_01.JPG), Hatsukari715, Public domain. [Схема Škoda](https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/1.9/77_kw_tdi_pd_engine/exhaust_system/removing_and_installing_parts_of_the_exhaust_system/removing_and_installing_pre-exhaust_pipe_with_diesel_particle_filter_(octavia_ii)/)
+
+## Указатель схем и номеров деталей
+
+Страницы 42–43 книги и 19–20 атласа содержат восемь ссылок на Workshop Manuals, SKANDIX, Volvo Parts Webstore и PartSouq. Четыре из них дополняют подписи из технического приложения. Позиции сверены с перечнями на страницах каталогов. [Адреса и пояснения](../sources/catalogs.json) хранятся вместе с исходниками. Сборка проверяет наличие адресов в обоих PDF. Сторонние каталоги могут меняться. Для просмотра необходим интернет.

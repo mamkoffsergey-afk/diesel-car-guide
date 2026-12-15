@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Fabia I  /  Передняя стойка",
+    "note": "1 — корпус ступичного подшипника, 4 — амортизатор, 5 — отбойник, 6 — пыльник, 7 — пружина. Сверху найдите подшипник 8 и опору 9. Это две отдельные позиции. На рисунке показана версия с тормозом FS-III.",
+    "url": "https://workshop-manuals.com/skoda/fabia-mk1/chassis/front_suspension_drive_shafts/repairing_the_front_suspension_strut/ii_summary_of_components_of_suspension_strut/"
+  },
+  {
+    "title": "Fabia I  /  Задняя балка с дисковыми тормозами",
+    "note": "7 — ступица с подшипником, 13 — сайлентблок, 14 — балка, 15 — цапфа, 20 — датчик скорости колеса. При проверке креплений проследите путь от кузова через втулку 13 к балке 14.",
+    "url": "https://workshop-manuals.com/skoda/fabia-mk1/chassis/rear_suspension_drive_shaft/rear_axle_with_disc_brake/summary_of_components_of_rear_axle/"
+  },
+  {
+    "title": "Octavia II  /  Задняя ось, передний привод",
+    "note": "7 — подрамник, 9 — нижний рычаг, 13 — верхний рычаг, 17 — корпус подшипника ступицы. Эксцентриковые болты 1 и 4 относятся к регулировке геометрии. Для версии 4×4 нужна другая схема.",
+    "url": "https://workshop-manuals.com/skoda/octavia-mk2/axles_steering/rear_suspension_drive_shaft/summary_of_components_assembly_carrier_suspension_arm_track_rod_for_rear_axle_rear_left_vehicle_level_sensorg76_%28vehicles_wi/"
+  },
+  {
+    "title": "Octavia II  /  Насос-форсунка 2.0 TDI PD, 125 кВт",
+    "note": "2 — ось коромысел, 4 — регулировочный винт, 5 — контргайка, 6 — насос-форсунка, 7 и 8 — уплотнительные кольца, 9 — головка блока. Сравните механический привод с фотографией узла Scania в приложении.",
+    "url": "https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/2.0/125_kw_tdi_pd_engine/fuel_preparation_system_diesel_injection/repairing_the_diesel_direct_injection_system_control_unit/unit_injectors_summary_of_components/"
+  },
+  {
+    "title": "Octavia II  /  Выпуск с DPF, 1.9 TDI PD, 77 кВт",
+    "note": "Найдите датчик давления G450. На иллюстрации рядом с упоминанием G450 цифрой 2 отмечена трубка давления, стрелкой — электрический разъём. На других рисунках этой страницы нумерация начинается заново.",
+    "url": "https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/1.9/77_kw_tdi_pd_engine/exhaust_system/removing_and_installing_parts_of_the_exhaust_system/removing_and_installing_pre-exhaust_pipe_with_diesel_particle_filter_(octavia_ii)/"
+  },
+  {
+    "title": "V40 до 2004 года  /  Фото задней подвески",
+    "note": "В интерактивном каталоге SKANDIX наведите курсор на узел или найдите 1005026 в списке. Это номер продавца для втулки нижнего рычага. В поле Reference указан номер Volvo 30620972.",
+    "url": "https://www.skandix.de/en/installationpictures/Volvo-V40---2004/rear-wheel-suspension/2000254/"
+  },
+  {
+    "title": "V40 2002 года  /  Схема задних рычагов",
+    "note": "В Volvo Parts Webstore позиция 2 соответствует втулке 30620972, позиция 3 — регулировочному эксцентрику, 4 — правому продольному рычагу. В каталоге выбрана бензиновая версия 1.9. Для дизеля проверьте применимость отдельно.",
+    "url": "https://www.volvopartswebstore.com/v-2002-volvo-v40--base--1-9l-l4-gas/suspension--rear-suspension"
+  },
+  {
+    "title": "Avensis T25  /  Передние амортизаторы",
+    "note": "В PartSouq для CDT250 найдите строки с периодом 06.2003–04.2006. Код 48510 обозначает правую сторону (RH), 48520 — левую (LH). В этом примере полные артикулы — 48510-09A03 и 48520-09870 соответственно.",
+    "url": "https://partsouq.com/catalogs/toyota/diagram/vin/sb1dw56l50e085827/c2q5d/chassis-driveline-s11rj5/front-spring-shock-absorber-d11voh/plain/"
+  }
+]

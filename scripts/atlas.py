@@ -1,4 +1,5 @@
 """Build the standalone companion atlas and verify image checksums."""
+from catalogs import verify_catalogs
 from plates import append_plates
 import hashlib
 import json
@@ -75,3 +76,4 @@ for n, chapter in enumerate(chapters):
 append_plates(doc, [[1, t, i+1] for i, t in enumerate(chapters)])
 doc.subset_fonts()
 doc.save(out/"Atlas.pdf", garbage=4, deflate=True)
+verify_catalogs(out/"Atlas.pdf")

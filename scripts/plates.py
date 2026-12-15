@@ -1,4 +1,5 @@
 """Append the same photographic and patent plates to both publications."""
+from catalogs import append_catalogs
 import hashlib
 import json
 from pathlib import Path
@@ -60,4 +61,5 @@ def append_plates(doc, toc, back=False):
         if back:
             page.insert_text((415,802),"К СОДЕРЖАНИЮ",fontname="DejaVuSans-Bold",fontsize=10,color=(0,.37,.38))
             page.insert_link({"kind":pdf.LINK_GOTO,"from":pdf.Rect(408,785,552,815),"page":1,"to":pdf.Point(0,0)})
+    append_catalogs(doc, toc, back)
     doc.set_toc(toc)
