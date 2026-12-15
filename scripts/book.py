@@ -1,4 +1,5 @@
 """Typeset the Russian buyer's guide, including photo credits and navigation."""
+from plates import append_plates
 import json
 from pathlib import Path
 import pymupdf as pdf
@@ -70,9 +71,9 @@ write(45,747,"Самостоятельное иллюстрированное и
 write(45,800,"Обложка   /   Octavia II Combi   •   Vauxford   •   CC BY-SA 4.0",10,False,white,505,assets[3]['source'])
 start("Как пользоваться книгой","Содержание")
 write(45,126,"Выберите главу нажатием. Внизу каждой страницы есть ссылка для возврата. Фотографии показывают кузов, включая бензиновые версии. Код дизеля и комплектацию конкретной машины сверяйте по VIN.",12)
-titles = [t for _,_,t,_ in sections]+["Лист осмотра","Документы и источники"]
+titles = [t for _,_,t,_ in sections]+["Лист осмотра","Документы и источники","Техническое приложение • фотографии и патенты"]
 for i,t in enumerate(titles):
-    y = 201+i*18
+    y = 201+i*17.6
     write(45,y,f"{i+3:02}",10,True,sea,32)
     write(88,y,t,11,False,ink,455,i+3)
 
@@ -122,11 +123,11 @@ for label,url,desc in [
     ("Техосмотр · руководство DVSA","https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles","Справочник по проверке тормозов, подвески, кузова и выбросов в Великобритании. Требования в вашей стране могут отличаться.")]:
     y = write(45,y+25,label,14,True,sea,505,url)
     y = write(45,y+3,desc,12)
-write(45,y+32,"Под каждой иллюстрацией есть ссылка на карточку Wikimedia Commons. Для CC BY-SA и CC0 нажмите на строку авторства, чтобы открыть условия. Изображения масштабированы без обрезки. Обложка повторяет фотографию из главы об Octavia II.",12)
+write(45,y+32,"Под фотографиями есть ссылки на Wikimedia Commons, под патентными листами — на оригиналы. Для CC BY-SA и CC0 нажмите на строку авторства, чтобы открыть условия. Изображения масштабированы без обрезки. Обложка повторяет фотографию из главы об Octavia II.",12)
+append_plates(doc, toc, back=True)
 for i,rect,target in links:
     action = dict(kind=pdf.LINK_GOTO,page=target-1,to=pdf.Point(0,0)) if isinstance(target,int) else dict(kind=pdf.LINK_URI,uri=target)
     doc[i].insert_link({"from":rect,**action})
-doc.set_toc(toc)
 doc.set_metadata({"title":"Дизель с пробегом. Как выбрать универсал или минивэн","subject":"Самостоятельное иллюстрированное издание"})
 doc.subset_fonts()
 Path("build").mkdir(exist_ok=True)

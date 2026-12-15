@@ -1,0 +1,78 @@
+[
+  {
+    "path": "assets/21.jpg",
+    "title": "\" 13 - ITALY - Fiat Panda 2003 suspension shock absorbers - Automotive suspension technologies and disk brake.JPG",
+    "author": "Pava",
+    "license": "CC BY-SA 3.0 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%22_13_-_ITALY_-_Fiat_Panda_2003_suspension_shock_absorbers_-_Automotive_suspension_technologies_and_disk_brake.JPG",
+    "sha256": "91a359f64c03f9dcdf46e43c05666d2fd882647366604c19cef4deb04b971115",
+    "manual": "https://workshop-manuals.com/skoda/fabia-mk1/chassis/front_suspension_drive_shafts/repairing_the_front_suspension_strut/ii_summary_of_components_of_suspension_strut/"
+  },
+  {
+    "path": "assets/22.jpg",
+    "title": "Torsion beam 1.jpg",
+    "author": "Cancun",
+    "license": "Public domain",
+    "terms": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Torsion_beam_1.jpg",
+    "sha256": "9c648013ef8aabbb6470b9b6a90ef2b33d6583b152dd5e0900e1232957c17879",
+    "manual": "https://workshop-manuals.com/skoda/fabia-mk1/chassis/rear_suspension_drive_shaft/rear_axle_with_disc_brake/summary_of_components_of_rear_axle/"
+  },
+  {
+    "path": "assets/23.jpg",
+    "title": "Bosch Unit Injector.JPG",
+    "author": "Panoha",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosch_Unit_Injector.JPG",
+    "sha256": "6ce92239588724b3aaa41f73d454ec2e9cff73b3c8c15934a236a0c607f2c597",
+    "manual": "https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/2.0/125_kw_tdi_pd_engine/fuel_preparation_system_diesel_injection/repairing_the_diesel_direct_injection_system_control_unit/unit_injectors_summary_of_components/"
+  },
+  {
+    "path": "assets/24.jpg",
+    "title": "Diesel particulate filter 01.JPG",
+    "author": "Hatsukari715",
+    "license": "Public domain",
+    "terms": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Diesel_particulate_filter_01.JPG",
+    "sha256": "59f075805c921aa4ac8116b70458fed50429ce8debe9bf6614072fb1f80eed88",
+    "manual": "https://workshop-manuals.com/skoda/octavia-mk2/drive_unit/1.9/77_kw_tdi_pd_engine/exhaust_system/removing_and_installing_parts_of_the_exhaust_system/removing_and_installing_pre-exhaust_pipe_with_diesel_particle_filter_(octavia_ii)/"
+  },
+  {
+    "path": "assets/25.png",
+    "title": "US 2624592 A · лист 1",
+    "author": "Earle S. MacPherson",
+    "license": "Патент США",
+    "terms": "https://www.uspto.gov/terms-use-uspto-websites",
+    "source": "https://patents.google.com/patent/US2624592A/en",
+    "sha256": "76df43605bcdecbd0322665d9b6f25ab9ca8d8fc922e22ab850d74d7c5ed1b09"
+  },
+  {
+    "path": "assets/26.png",
+    "title": "US 2624592 A · лист 2",
+    "author": "Earle S. MacPherson",
+    "license": "Патент США",
+    "terms": "https://www.uspto.gov/terms-use-uspto-websites",
+    "source": "https://patents.google.com/patent/US2624592A/en",
+    "sha256": "5df9e237f38266d6773992fa244278222206ba92eea0d936518b48c24cc0908f"
+  },
+  {
+    "path": "assets/27.png",
+    "title": "US 5409254 A · лист 1",
+    "author": "T. O. Minor, S. L. Kretschmer, M. J. Erickson",
+    "license": "Патент США",
+    "terms": "https://www.uspto.gov/terms-use-uspto-websites",
+    "source": "https://patents.google.com/patent/US5409254A/en",
+    "sha256": "fa5403a0917eb24113bbb498c5d6338bdb72a777d86384abd60a75d427d7ca79"
+  },
+  {
+    "path": "assets/28.png",
+    "title": "US 4497299 A · лист 1",
+    "author": "Michael M. Schechter",
+    "license": "Патент США",
+    "terms": "https://www.uspto.gov/terms-use-uspto-websites",
+    "source": "https://patents.google.com/patent/US4497299A/en",
+    "sha256": "1d1354f1f7c4006d4cdd37e73cec1b824658d6e464cbaeb2bbc94f2023bef03d"
+  }
+]

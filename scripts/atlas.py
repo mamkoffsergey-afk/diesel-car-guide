@@ -1,4 +1,5 @@
 """Build the standalone companion atlas and verify image checksums."""
+from plates import append_plates
 import hashlib
 import json
 from pathlib import Path
@@ -71,6 +72,6 @@ for n, chapter in enumerate(chapters):
     line(816, "Фото показывает кузов. Двигатель указан только при наличии данных об этой версии."
          if n < 7 else "Примеры устройства узлов. Комплектацию конкретного автомобиля проверяйте по VIN.", 10, False, teal)
 
-doc.set_toc([[1, t, i+1] for i, t in enumerate(chapters)])
+append_plates(doc, [[1, t, i+1] for i, t in enumerate(chapters)])
 doc.subset_fonts()
 doc.save(out/"Atlas.pdf", garbage=4, deflate=True)
